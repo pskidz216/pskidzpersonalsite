@@ -7,7 +7,7 @@ import { pathShowsDecorativeChrome } from "@/lib/routeChrome";
  * Subtle film-grain texture over the entire viewport. SVG noise filter,
  * ultra-low opacity, pointer-events:none, fixed so it never moves.
  *
- * Skipped on bond-no-9 sub-routes so client-review content reads on
+ * Skipped on text-dense back pages (see routeChrome) so they read on
  * clean paper.
  */
 export function NoiseOverlay() {
